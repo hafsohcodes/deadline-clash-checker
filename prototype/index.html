@@ -1,0 +1,145 @@
+ 
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Deadline Clash Checker</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+ 
+    <div class="container"> 
+ 
+        <aside class="sidebar"> 
+            <h2>Deadline Checker</h2> 
+            <p>Academic Manager</p> 
+ 
+            <nav> 
+                <a href="#" class="active">Dashboard</a> 
+                <a href="#">All Deadlines</a> 
+                <a href="#">Add Deadline</a> 
+                <a href="#">Check Clashes</a> 
+                <a href="#">About Project</a> 
+            </nav> 
+        </aside> 
+ 
+        <main class="main-content"> 
+            <header> 
+                <h1>Dashboard</h1> 
+                <p>Welcome! Keep track of your academic deadlines.</p> 
+            </header> 
+ 
+            <section class="summary-cards"> 
+                <div class="card"> 
+                    <h3>Total Deadlines</h3> 
+                    <p>3</p> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3>Upcoming</h3> 
+                    <p>2</p> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3>Clashes Found</h3> 
+                    <p>1</p> 
+                </div> 
+            </section> 
+ 
+            <section class="deadlines" id="recent">
+                <h2>Recent Deadlines</h2> 
+ 
+                <div class="deadline-item"> 
+                    <div> 
+                        <h3>CSC 201</h3> 
+                        <p>Programming Assignment</p> 
+                    </div> 
+                    <span>29 Dec 2026</span> 
+                </div> 
+ 
+                <div class="deadline-item"> 
+                    <div> 
+                        <h3>IFT 211</h3> 
+                        <p>Digital Logic Test</p> 
+                    </div> 
+                    <span>29 Dec 2026</span> 
+                </div> 
+ 
+                <div class="deadline-item"> 
+                    <div> 
+                        <h3>STA 111</h3> 
+                        <p>Statistics Exercise</p> 
+                    </div> 
+                    <span>05 Jan 2027</span> 
+                </div> 
+            </section> 
+            <section class="clash-report" id="clashes">
+                <h2>Deadline clash Report</h2>
+                <P>Check whether multiple academic tasks share the same due date.</P>
+                <button id="checkClashesBtn">Check for Clashes</button>
+                <div id="clashResults"></div>
+            </section>
+ <section class="all-deadlines" id="all">
+    <h2>All Academic Deadlines</h2>
+    <p>View your complete list of saved deadlines.</p>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Course Code</th>
+                    <th>Task Description</th>
+                    <th>Due Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="allDeadlinesTable"></tbody>
+        </table>
+    </div>
+ </section>
+        </main> 
+         
+<section class="add-deadline" id="add"> 
+    <h2>Add New Deadline</h2> 
+    <p>Enter your academic task details below.</p> 
+ 
+    <form id="deadlineForm"> 
+        <label>Course Code</label> 
+        <input type="text" id="courseCode" placeholder="e.g. CSC 201" required> 
+ 
+        <label>Task Description</label> 
+        <input type="text" id="taskDescription" placeholder="e.g. Programming Assignment" 
+required> 
+ 
+        <label>Due Date</label> 
+        <input type="date" id="dueDate" required> 
+ 
+        <button type="submit">Add Deadline</button> 
+    </form> 
+</section> 
+ 
+    </div> 
+ <section class="about-project" id="about"> 
+    <h2>About Deadline Clash Checker</h2> 
+ 
+    <p> 
+        Deadline Clash Checker is an academic deadline management 
+        system designed to help students organize their assignments, 
+        tests, projects and other academic activities. 
+    </p> 
+ 
+    <p> 
+        The system allows students to add, view, edit and delete 
+        deadlines, while detecting multiple academic activities 
+        scheduled for the same date. 
+    </p> 
+ 
+    <p> 
+        This project was developed using C programming as part 
+        of our academic learning process. 
+    </p> 
+</section> 
+    <script src="script.js"></script> 
+</body> 
+</html> 
+ 
